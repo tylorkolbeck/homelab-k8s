@@ -27,4 +27,3 @@ routes:
 - subdomain: hello
 - subdomain: hello2
 - subdomain: hello3
-- subdomain: test4
