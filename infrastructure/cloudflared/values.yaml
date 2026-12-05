@@ -3,7 +3,6 @@ global:
   domain: ghport.com
   appsNamespace: apps
   cloudflare:
-    tunnelId: 0a34eb9a-78c0-4ab8-934c-efc911515c34
     credentialsSecret: tunnel-credentials
 
 namespace: argocd
