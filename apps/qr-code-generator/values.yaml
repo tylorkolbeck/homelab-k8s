@@ -1,6 +1,6 @@
 image:
   repository: tylorkolbeck/qr-code-generator
-  tag: sha-eb8c56a177a1c2940bb9eda3af54689314a9d384
+  tag: v1.0.4
 
 service:
   port: 80
