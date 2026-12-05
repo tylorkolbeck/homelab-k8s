@@ -16,5 +16,6 @@ global:
 
   # External-DNS settings
   externalDns:
+    zoneId: 2f6fd0c47a52fd503d364fb6e85fc9e0
     registry: txt
     txtOwnerId: k3s-gitops

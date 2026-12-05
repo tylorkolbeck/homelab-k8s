@@ -26,6 +26,9 @@ spec:
             - --domain-filter={{ .Values.global.domain }}
             - --registry={{ .Values.global.externalDns.registry }}
             - --txt-owner-id={{ .Values.global.externalDns.txtOwnerId }}
+            {{ if .Values.global.externalDns.zoneId }}
+            - --zone-id-filter={{ .Values.global.externalDns.zoneId }}
+            {{ end }}
           env:
             - name: CF_API_TOKEN
               valueFrom:

@@ -5,6 +5,7 @@ global:
     apiTokenSecret: cloudflare-api-token
     apiTokenKey: token
   externalDns:
+      zoneId: ""
     registry: txt
     txtOwnerId: k3s-gitops
 
