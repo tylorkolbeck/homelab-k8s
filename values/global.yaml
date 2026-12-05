@@ -8,7 +8,7 @@ global:
 
   # Cloudflare Tunnel & API settings
   cloudflare:
-    tunnelId: 0a34eb9a-78c0-4ab8-934c-efc911515c34
+    tunnelId: efb04995-f757-4d36-9067-aba63d19d7ef
     proxied: true
     credentialsSecret: tunnel-credentials
     apiTokenSecret: cloudflare-api-token
