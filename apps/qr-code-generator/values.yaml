@@ -1,0 +1,10 @@
+image:
+  repository: tylorkolbeck/qr-code-generator
+  tag: sha-eb8c56a177a1c2940bb9eda3af54689314a9d384
+
+service:
+  port: 80
+  targetPort: 8080
+
+dns:
+  enabled: true
