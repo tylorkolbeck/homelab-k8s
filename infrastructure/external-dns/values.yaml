@@ -19,4 +19,4 @@ image:
 
 provider: cloudflare
 sources:
-  - service
+- service
