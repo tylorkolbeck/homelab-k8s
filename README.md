@@ -68,7 +68,9 @@ Append the subdomain to the `routes` list in [`infrastructure/cloudflared/values
 ```yaml
 routes:
   - subdomain: argocd
-    service: http://argocd-server.argocd.svc.cluster.local:80
+    service: https://argocd-server.argocd.svc.cluster.local:443
+    originRequest:
+      noTLSVerify: true
   - subdomain: hello
   - subdomain: hello2
   - subdomain: myapp

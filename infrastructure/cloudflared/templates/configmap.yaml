@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: cloudflared-config
-  namespace: {{ .Values.namespace }}
+  namespace: { ? { .Values.namespace } }
 data:
   config.yaml: |
     tunnel: {{ .Values.global.cloudflare.tunnelId }}
@@ -17,5 +17,9 @@ data:
       {{- $serviceUrl := .service | default (printf "http://%s.%s.svc.cluster.local:%v" $svcName $svcNs $svcPort) }}
       - hostname: {{ $hostname }}
         service: {{ $serviceUrl }}
+      {{ if .originRequest }}
+        originRequest:
+          noTLSVerify: {{ .originRequest.noTLSVerify }}
+      {{ end }}
       {{- end }}
       - service: http_status:404

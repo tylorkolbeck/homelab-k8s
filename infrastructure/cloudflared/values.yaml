@@ -20,7 +20,9 @@ metricsAddr: 0.0.0.0:20000
 # It automatically routes `<subdomain>.<global.domain>` -> `http://<subdomain>-svc.<global.appsNamespace>.svc.cluster.local:80`
 # You can also override `serviceName`, `namespace`, `port`, or provide a full `service` URL.
 routes:
-  - subdomain: argocd
-    service: http://argocd-server.argocd.svc.cluster.local:80
-  - subdomain: hello
-  - subdomain: hello2
+- subdomain: argocd
+  service: https://argocd-server.argocd.svc.cluster.local:443
+  originRequest:
+    noTLSVerify: true
+- subdomain: hello
+- subdomain: hello2
