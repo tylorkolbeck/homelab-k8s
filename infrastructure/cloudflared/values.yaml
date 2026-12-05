@@ -26,4 +26,3 @@ routes:
     noTLSVerify: true
 - subdomain: hello
 - subdomain: hello2
-- subdomain: hello3
