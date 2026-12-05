@@ -27,3 +27,4 @@ routes:
 - subdomain: hello
 - subdomain: hello2
 - subdomain: qr-code-generator
+- subdomain: svg-to-stl

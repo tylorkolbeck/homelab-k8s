@@ -1,0 +1,10 @@
+image:
+  repository: tylorkolbeck/svg-to-stl
+  tag: v1.0.1
+
+service:
+  port: 80
+  targetPort: 8080
+
+dns:
+  enabled: true
