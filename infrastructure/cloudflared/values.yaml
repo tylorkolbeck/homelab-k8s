@@ -24,7 +24,5 @@ routes:
   service: https://argocd-server.argocd.svc.cluster.local:443
   originRequest:
     noTLSVerify: true
-- subdomain: hello
-- subdomain: hello2
 - subdomain: qr-code-generator
 - subdomain: svg-stl
