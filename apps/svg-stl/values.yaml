@@ -1,6 +1,6 @@
 image:
   repository: tylorkolbeck/svg-to-stl
-  tag: v1.0.2
+  tag: v1.0.3
 
 service:
   port: 80
